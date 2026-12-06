@@ -14,10 +14,10 @@ Senior full-stack engineer with 12+ years of experience, based in Barcelona. I b
 
 ## Things I built
 
-- [Markit](https://markit.sh) — an MCP server that lets Claude work in Google Ads, GA4, Tag Manager and Search Console. Every change needs your approval.
+- [Markit](https://markit.sh) — an MCP server that lets Claude work in Google Ads, GA4, Tag Manager and Search Console.
 - [Hinode](https://hinode.sh) — cloud Linux workspaces with on-demand NVIDIA GPUs for AI builders.
 - [Vnutri](https://vnutri.app) — a nutrition app in 7 languages, live on the App Store.
-- [KeyDown](https://github.com/iamursky/keydown) — a typing trainer that finds your weak keys. I use it to learn Colemak Mod-DH on a ZSA Moonlander.
+- [KeyDown](https://github.com/iamursky/keydown) — a typing trainer that finds your weak keys.
 
 Open source: Claude skills [sokrati](https://github.com/iamursky/sokrati) and [carbon-skill](https://github.com/iamursky/carbon-skill), and [tonable](https://github.com/iamursky/tonable), an MCP server for Ableton.
 
