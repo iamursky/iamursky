@@ -1,6 +1,6 @@
 # Hi, I'm Ilya
 
-Senior full-stack engineer with 12+ years of experience, based in Barcelona. I build web and mobile products from the first prototype to production, and I add AI to them: LLM features and MCP servers for Claude.
+Senior full-stack engineer with 12 years of experience, based in Barcelona. I build web and mobile products from the first prototype to production, and I add AI to them: LLM features and MCP servers for Claude.
 
 **Open to full-time or contract roles, remote, CET time zone.**
 
